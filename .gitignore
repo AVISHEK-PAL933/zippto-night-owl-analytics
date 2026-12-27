@@ -1,0 +1,39 @@
+# Environment variables & API credentials / secrets
+.env
+.env.*
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & temporary / test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+
+# Large / generated analytical outputs & proprietary customer/order CSVs
+# (Regenerate locally via: python -m src.data_cleaning && python -m src.database)
+data/raw/*.zip
+data/raw/extracted/orders.csv
+data/raw/extracted/customers.csv
+data/raw/extracted/experiment_assignment.csv
+data/processed/orders_*.csv
+data/processed/customers_clean.csv
+data/processed/experiment_assignment_clean.csv
+data/processed/*.db
+data/processed/*.db-wal
+data/processed/*.db-shm
+data/audit/data_quality_audit.csv
+
+# OS artifacts
+.DS_Store
+Thumbs.db
